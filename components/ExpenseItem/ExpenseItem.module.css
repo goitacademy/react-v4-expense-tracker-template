@@ -8,7 +8,7 @@
   text-decoration: none;
 }
 
-/* Фон при наведенні тільки для посилання: до уроку «Динамічні маршрути» рядок — <div> і не клікається */
+/* Фон при наведенні тільки для рядка-посилання */
 a.item:hover {
   color: var(--color-text);
   background-color: var(--color-hover);
