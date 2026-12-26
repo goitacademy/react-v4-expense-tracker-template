@@ -1,4 +1,4 @@
-/* Користувач: email і форма з кнопкою Log out; гість: Log in (buttonGhost) і Sign up (buttonPrimary) */
+/* Користувач: email і форма з кнопкою Log out; гість: Log in (<ButtonLink variant="ghost">) і Sign up (<ButtonLink>) */
 .menu {
   display: flex;
   align-items: center;

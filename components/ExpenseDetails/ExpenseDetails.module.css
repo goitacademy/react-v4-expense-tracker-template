@@ -73,7 +73,7 @@
   font-weight: 500;
 }
 
-/* Edit (<Link className="button buttonSecondary">) і DeleteButton (M6) */
+/* Edit (<ButtonLink variant="secondary">) і DeleteButton (M6) */
 .actions {
   display: flex;
   gap: 12px;

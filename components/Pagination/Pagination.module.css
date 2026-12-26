@@ -1,6 +1,6 @@
 /* <nav>: Previous, «Page 2 of 4», Next.
-   Previous і Next — <Link className="button buttonSecondary">;
-   на першій і останній сторінці — <a className="button buttonSecondary" role="link" aria-disabled="true"> без href. */
+   Previous і Next — <ButtonLink variant="secondary">;
+   на першій і останній сторінці — <Button variant="secondary" disabled>. */
 .pagination {
   display: flex;
   align-items: center;

@@ -23,7 +23,7 @@
   gap: 16px;
 }
 
-/* «Save expense» (button buttonPrimary) і Cancel (<Link className="button buttonGhost">) */
+/* «Save expense» (<Button>) і Cancel (<ButtonLink variant="ghost">) */
 .actions {
   display: flex;
   gap: 12px;

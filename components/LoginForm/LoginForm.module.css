@@ -26,11 +26,6 @@
   color: var(--color-text-secondary);
 }
 
-/* Кнопка на всю ширину: className={`button buttonPrimary ${styles.submit}`} */
-.submit {
-  width: 100%;
-}
-
 /* «No account yet? Sign up» */
 .switch {
   font-size: 14px;
