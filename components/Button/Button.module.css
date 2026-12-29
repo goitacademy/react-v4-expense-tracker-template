@@ -59,7 +59,7 @@
   background-color: var(--color-danger-soft);
 }
 
-/* «Saving…», «Deleting…»; неактивні Previous і Next */
+/* «Saving…», «Deleting…» */
 .button:disabled {
   color: var(--color-disabled);
   background-color: var(--color-surface-muted);
